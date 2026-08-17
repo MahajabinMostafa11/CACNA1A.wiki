@@ -42,3 +42,12 @@ Chronological record of wiki activity.
 - Flagged a data-quality caveat on Publications-Corpus-CACNA1A.md: manual spot-check of the residual 207 found at least two records with no plausible CACNA1A relevance (a climate-modeling paper, an organic-chemistry synthesis paper), both still tagged `diseases: CACNA1A` in the raw corpus — likely corpus-assembly false positives, not genuine CACNA1A literature
 - Added a Research Topics category to index_CACNA1A.md and Home_CACNA1A.md
 - Verified via scripts/wiki-reciprocity.py: 0 violations (9 content pages). Rebuilt the KG (scripts/kg/build-graph.sh): 15 files processed, mondo: still resolves to 5 correct MONDO IRIs
+
+## [2026-08-17] ingest | Hand-classified the residual 207
+- by: Mahajabin Mostafa via claude-code
+- Manually read all 207 titles/abstracts in the residual bucket (automated keyword matching couldn't sort it further) and sorted into: genetic-testing/diagnostic-yield studies (~65), confirmed off-target corpus noise (~59), general non-CACNA1A-specific channel biophysics (~28), CACNA1A genotype-phenotype studies and case reports (~26), broader polyglutamine/CAG-repeat context (~12), and 19p13 deletion syndromes / Malan syndrome (9) — counts are manual and approximate, ~7 records didn't fit any bucket cleanly
+- Created CACNA1A-Genotype-Phenotype-and-Case-Reports.md (concept, ~26 records): cross-condition genotype-phenotype cohorts, symptom-specific/treatment studies (gait analysis, N-acetyl-leucine), and atypical presentations that don't center on one of the four named conditions
+- Added "19p13 deletion syndromes (Malan syndrome)" and "Genetic testing and diagnostic-yield studies" subsections to CACNA1A-Related-Conditions-and-Differential-Diagnosis.md; added "Broader polyglutamine-disease context" section to CAG-Repeat-Expansion.md; noted the general-biophysics subset on CACNA1A-Channel-Biophysics.md
+- Cross-linked the new page and subsections from CACNA1A.md, Developmental-and-Epileptic-Encephalopathy-42.md, Episodic-Ataxia-Type-2.md, Familial-Hemiplegic-Migraine-Type-1.md, Spinocerebellar-Ataxia-Type-6.md, and CACNA1A-Channel-Biophysics.md
+- Expanded the data-quality caveat on Publications-Corpus-CACNA1A.md with the fuller noise list (cattle/pig/horse GWAS, cancer methylation panels, crucian-carp cardiac study, etc. — up from the initial "at least two" spot-check)
+- Verified via scripts/wiki-reciprocity.py: 0 violations (10 content pages). Rebuilt the KG: 16 files processed, mondo: still resolves to 5 correct MONDO IRIs
