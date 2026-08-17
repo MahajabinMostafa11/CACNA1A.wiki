@@ -39,6 +39,7 @@ Literature beyond the four named conditions: channel biology and clinical differ
 
 - [CACNA1A Channel Biophysics](CACNA1A-Channel-Biophysics)
 - [CACNA1A: Related Conditions and Differential Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis)
+- [CACNA1A: Genotype-Phenotype Studies and Case Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports)
 
 ## Getting Started
 

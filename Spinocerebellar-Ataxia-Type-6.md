@@ -30,4 +30,5 @@ SCA6 shares its causal gene and, per Jodice et al. 1997, a partially overlapping
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) — overlapping CAG-repeat mechanism
 - [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) — Purkinje cell channel localization underlying the cerebellar phenotype
 - [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — RFC1-related disorders and other late-onset ataxia look-alikes
+- [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) — cross-condition genotype-phenotype cohorts that include SCA6 presentations
 - [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (764 matched records, the largest of the four)

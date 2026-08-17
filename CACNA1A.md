@@ -29,7 +29,7 @@ Boesch & Indelicato 2021 (*Frontiers in Neurology*) frame EA2 and FHM1 together 
 
 ## Beyond the four conditions
 
-Most of the corpus is not about any single named condition: [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) covers the channel-regulation and mouse-model literature the four condition pages draw their mechanisms from, and [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) covers clinical look-alikes and exploratory genetic associations that come up in the same literature without being CACNA1A disorders themselves.
+Most of the corpus is not about any single named condition: [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) covers the channel-regulation and mouse-model literature the four condition pages draw their mechanisms from, [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) covers clinical look-alikes and exploratory genetic associations, and [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) covers CACNA1A-specific case reports that cut across the four conditions rather than fitting one cleanly.
 
 ## See also
 
@@ -37,6 +37,7 @@ Most of the corpus is not about any single named condition: [CACNA1A-Channel-Bio
 - [CAG-Repeat-Expansion](CAG-Repeat-Expansion) — the repeat-expansion mechanism referenced above
 - [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) — channel regulation and mouse-model literature
 - [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — clinical look-alikes and exploratory associations
+- [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) — cross-condition case reports and genotype-phenotype cohorts
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2)
 - [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6)
 - [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42)

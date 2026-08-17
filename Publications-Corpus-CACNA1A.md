@@ -40,9 +40,22 @@ The unmatched bucket is not one undifferentiated pile — it splits into disting
 | Channel biophysics, regulation, mouse models | 467 | [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) |
 | Differential diagnosis / clinical look-alikes | 111 | [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) |
 | Exploratory genetic associations (ASD, blood pressure, glaucoma, etc.) | 45 | [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) |
-| Residual / unclassified | 207 | none — see caveat below |
+| Residual (207) — hand-classified below | 207 | see breakdown |
 
-**Data-quality caveat:** manually spot-checking the residual 207 turned up records with no plausible connection to CACNA1A biology at all — e.g. a South Korean agro-climate/heat-extreme climate-modeling paper, and an organic-chemistry total-synthesis paper for the antibiotic negamycin. Both carry `diseases: [{code: "CACNA1A"}]` in the raw data. These read as false positives in how the source corpus was assembled (likely broad automated literature-mining that occasionally mismatches on an unrelated token), not as genuine CACNA1A literature. The residual bucket also contains real, uncategorized CACNA1A content (e.g. case reports, a 2024 ovarian-cancer study on CACNA1A's role via m6A RNA modification) mixed in with this noise — it was left unclassified rather than force-fit into a themed page, consistent with sparse-accurate over dense-speculative.
+### Breakdown of the residual 207
+
+Automated keyword matching couldn't sort this last group cleanly, so it was hand-classified by reading all 207 titles and abstracts (2026-08-17). Counts below are manual and approximate — a few records legitimately span two categories, and roughly 7 didn't fit any bucket cleanly enough to count confidently:
+
+| Sub-theme | Records (approx.) | Where it went |
+|---|---|---|
+| Genetic-testing / NGS diagnostic-yield studies (CACNA1A as one gene in a screened panel) | ~65 | New subsection on [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) |
+| Confirmed off-target / corpus noise (see below) | ~59 | Documented here, no page |
+| General calcium/ion-channel biophysics (not CACNA1A-specific — other Cav/K channels) | ~28 | Folded into scope of [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) |
+| CACNA1A genotype-phenotype studies and case reports (cross-condition or atypical) | ~26 | New page: [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) |
+| Broader polyglutamine/CAG-repeat disease context | ~12 | Folded into [CAG-Repeat-Expansion](CAG-Repeat-Expansion) |
+| 19p13 deletion syndromes (Malan syndrome: NFIX + CACNA1A co-deletion) | 9 | New subsection on [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) |
+
+**Data-quality caveat, expanded:** the confirmed-noise group (~59 records, up from the "at least two" spotted in the first pass) spans several unrelated fields entirely — cattle and buffalo QTL/GWAS studies, Tibetan pig and horse-breed genomics, cancer DNA-methylation panels (bladder, breast, lung, ovarian, prostate), a South Korean agro-climate projection study, an organic-chemistry total-synthesis paper for the antibiotic negamycin, black-footed ferret sperm methylation, and crucian-carp cardiac electrophysiology, among others. All still carry `diseases: [{code: "CACNA1A"}]` in the raw data. The pattern is consistent with broad automated literature-mining that occasionally keys off an unrelated token (some are large multi-gene panels or GWAS tables where CACNA1A appears as one of thousands of genes, not a finding) rather than a deliberate CACNA1A search — these are false positives in corpus assembly, not genuine CACNA1A literature, and were not force-fit into any themed page.
 
 ## Foundational papers identified
 
@@ -53,7 +66,8 @@ The single most-cited record in the corpus is Ophoff et al. 1996 (*Cell*, 2054 c
 - [CACNA1A](CACNA1A) — the gene/channel this corpus is about
 - [CAG-Repeat-Expansion](CAG-Repeat-Expansion) — mechanism distinguishing SCA6 (and some EA2 cases) from the rest
 - [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) — largest theme in the unmatched bucket
-- [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — second-largest theme, plus the data-quality caveat detail
+- [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — differential diagnosis, Malan syndrome, and diagnostic-yield studies
+- [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) — cross-condition case reports from the residual 207
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2)
 - [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6)
 - [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42)

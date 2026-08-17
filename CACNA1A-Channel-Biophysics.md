@@ -26,6 +26,8 @@ Several classic *Cacna1a* mouse alleles recur through this literature as tools f
 
 This literature is the mechanistic substrate the four condition pages draw on when explaining *how* a given mutation type produces its phenotype — e.g. presynaptic Cav2.1 dysfunction is the proposed basis for the ataxia mechanism described on [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2), and calmodulin/Ca²⁺-sensor regulation is directly relevant to the gain-of-function mechanism on [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1). None of these records individually center on EA2, SCA6, DEE42, or FHM1, which is why they form their own bucket rather than being folded into a condition page.
 
+A further ~28 records surfaced when hand-classifying the corpus's residual 207 (see [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A)) extend this same theme to channel biology *not* specific to Cav2.1 — other voltage-gated calcium channels (Cav1.2, Cav2.2, Cav2.3), potassium channels (SK/KCa), and general reviews of calcium signaling in neurodegeneration and epilepsy. These sit within this page's scope conceptually but weren't individually cited above, since they're one step further removed from CACNA1A specifically. Some describe animal-model symptom studies (sleep, maternal behavior, seizure susceptibility) using CACNA1A mutant mice/rats rather than basic channel biology — those are covered instead on [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports), which extends this page's mouse-model literature into symptom-specific territory.
+
 ## See also
 
 - [CACNA1A](CACNA1A) — parent gene/channel page
@@ -33,4 +35,5 @@ This literature is the mechanistic substrate the four condition pages draw on wh
 - [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1) — clinical condition this biology underlies
 - [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6) — clinical condition this biology underlies
 - [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — the other major non-condition-specific theme in the corpus
+- [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) — symptom-specific mouse/rat studies extending this page's mouse-model literature
 - [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (467 matched records)

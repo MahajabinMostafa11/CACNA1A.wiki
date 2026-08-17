@@ -29,4 +29,5 @@ FHM1 is allelic with [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) via the sa
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) — allelic disorder from the same founding study
 - [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) — the R192Q knock-in mouse model and channel-current mechanism
 - [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — vestibular migraine and cluster headache clinicians rule out against FHM1
+- [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) — the lack of an approved CACNA1A treatment noted there, versus the N-acetyl-leucine ataxia case series
 - [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (567 matched records)

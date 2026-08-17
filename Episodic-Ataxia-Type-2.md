@@ -31,4 +31,5 @@ EA2 is allelic with [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Mi
 - [CAG-Repeat-Expansion](CAG-Repeat-Expansion) — the repeat mechanism EA2 shares with SCA6 in some families
 - [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) — Purkinje cell physiology underlying the ataxia mechanism
 - [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — RFC1-related disorders and infantile paroxysmal disorders clinicians rule out against EA2
+- [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) — cross-condition genotype-phenotype cohorts that include EA2 presentations
 - [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (652 matched records)

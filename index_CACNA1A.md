@@ -20,7 +20,8 @@ Catalog of all wiki pages, organized by category.
 
 ## Research Topics
 - [CACNA1A Channel Biophysics](CACNA1A-Channel-Biophysics) — channel regulation, presynaptic function, mouse models
-- [CACNA1A: Related Conditions and Differential Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — clinical look-alikes and exploratory genetic associations
+- [CACNA1A: Related Conditions and Differential Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — clinical look-alikes, Malan syndrome, and diagnostic-yield studies
+- [CACNA1A: Genotype-Phenotype Studies and Case Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) — cross-condition case reports and genotype-phenotype cohorts
 
 ## Sources
 - [Publications Corpus — CACNA1A](Publications-Corpus-CACNA1A) — literature corpus summary (2,556 records)
