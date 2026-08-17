@@ -1,6 +1,7 @@
 ---
 type: index
 up: "[[Home_CACNA1A]]"
+timestamp: "2026-08-17T02:04:20-04:00"
 ---
 
 # Log — CACNA1A
@@ -59,3 +60,11 @@ Chronological record of wiki activity.
 - Cross-linked Malan-Syndrome.md from CACNA1A-Related-Conditions-and-Differential-Diagnosis.md, Developmental-and-Epileptic-Encephalopathy-42.md, and Publications-Corpus-CACNA1A.md; added a DEE42 -> Related-Conditions back-link that had gone missing during the edit
 - No orphans, dead links (beyond the two known cross-repo/documentation exceptions), missing frontmatter, or untyped pages found
 - Verified via scripts/wiki-reciprocity.py: 0 violations (11 content pages). Rebuilt the KG: 17 files processed, mondo: still resolves to 5 correct MONDO IRIs
+
+## [2026-08-17] update | Migrated modified: to timestamp: (OKF-conformant)
+- by: Mahajabin Mostafa via claude-code
+- Replaced the `modified:` frontmatter field with `timestamp:` (ISO 8601 UTC datetime), matching Google Cloud's Open Knowledge Format spec; `created:` is untouched everywhere
+- Backfilled `timestamp:` on all 16 frontmatter-bearing pages using each file's real last-commit datetime (`git log -1 --format=%aI`), not today's date
+- Updated `scripts/kg/local-context.jsonld`: `timestamp:` now maps to `dcterms:date` (`xsd:dateTime`), replacing the `modified:` → `dcterms:modified` mapping
+- Updated SCHEMA_CACNA1A.md (Required Fields, Provenance Timestamps section, Ingest checklist step 3) and `wiki/init-wiki.sh` (Home/Index/Log/SCHEMA create-mode heredocs) so new pages stamp `timestamp:` going forward
+- Verified via `scripts/kg/build-graph.sh --wiki wiki/CACNA1A.wiki --stats`: 16 `dcterms:date "..."^^xsd:dateTime` triples emitted correctly; zero `modified`/`dcterms:modified` references remain in the build output
