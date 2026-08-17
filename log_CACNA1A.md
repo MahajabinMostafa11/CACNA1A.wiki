@@ -51,3 +51,11 @@ Chronological record of wiki activity.
 - Cross-linked the new page and subsections from CACNA1A.md, Developmental-and-Epileptic-Encephalopathy-42.md, Episodic-Ataxia-Type-2.md, Familial-Hemiplegic-Migraine-Type-1.md, Spinocerebellar-Ataxia-Type-6.md, and CACNA1A-Channel-Biophysics.md
 - Expanded the data-quality caveat on Publications-Corpus-CACNA1A.md with the fuller noise list (cattle/pig/horse GWAS, cancer methylation panels, crucian-carp cardiac study, etc. — up from the initial "at least two" spot-check)
 - Verified via scripts/wiki-reciprocity.py: 0 violations (10 content pages). Rebuilt the KG: 16 files processed, mondo: still resolves to 5 correct MONDO IRIs
+
+## [2026-08-17] lint | Second lint pass
+- by: Mahajabin Mostafa via claude-code
+- Found Home_CACNA1A.md's Categories section was missing mirrors for two top-level index_CACNA1A.md categories (Sources, Reference) that had existed since earlier ingests without ever being mirrored to Home; added both, per SCHEMA's "Home mirrors the Index's top-level categories" rule
+- Promoted the Malan syndrome subsection out of CACNA1A-Related-Conditions-and-Differential-Diagnosis.md into its own page, Malan-Syndrome.md (concept, 9 records), with a comparison of how the same CACNA1A-haploinsufficiency mechanism produces different phenotypes depending on whether NFIX is co-deleted
+- Cross-linked Malan-Syndrome.md from CACNA1A-Related-Conditions-and-Differential-Diagnosis.md, Developmental-and-Epileptic-Encephalopathy-42.md, and Publications-Corpus-CACNA1A.md; added a DEE42 -> Related-Conditions back-link that had gone missing during the edit
+- No orphans, dead links (beyond the two known cross-repo/documentation exceptions), missing frontmatter, or untyped pages found
+- Verified via scripts/wiki-reciprocity.py: 0 violations (11 content pages). Rebuilt the KG: 17 files processed, mondo: still resolves to 5 correct MONDO IRIs
