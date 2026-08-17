@@ -1,6 +1,12 @@
 ---
 type: index
 up: "[[WIKI-INDEX]]"
+mondo:
+  - "MONDO:0007163"   # Episodic ataxia type 2
+  - "MONDO:0008457"   # Spinocerebellar ataxia type 6
+  - "MONDO:0014917"   # Developmental and epileptic encephalopathy 42
+  - "MONDO:0020756"   # Familial hemiplegic migraine type 1
+created: "2026-08-17"
 ---
 
 # CACNA1A
