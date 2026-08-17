@@ -31,7 +31,7 @@ A smaller set of records places CACNA1A within a broader candidate-gene or GWAS 
 
 ## 19p13 deletion syndromes (Malan syndrome)
 
-A distinct, coherent cluster of 9 records concerns **Malan syndrome**, an NFIX-driven overgrowth disorder (long triangular face, macrocephaly, intellectual disability) caused by deletions or point mutations at 19p13.2 — the same chromosomal region as CACNA1A. Delvecchio/Malan et al. and subsequent case reports (2017-2018) describe patients whose 19p13.2p13.12 deletion spans *both* NFIX and CACNA1A, adding developmental delay, epilepsy, and ataxia on top of the classical NFIX overgrowth phenotype. Priolo et al. 2018 ("Further delineation of Malan syndrome," *Human Mutation*, 66 citations) compared 45 newly reported individuals against 35 prior cases to characterize the syndrome's core features. This is mechanistically distinct from the four named CACNA1A conditions — CACNA1A haploinsufficiency here is a contributing factor within a larger contiguous-gene deletion, not the primary genetic lesion — but it is the same haploinsufficiency mechanism Riou/Damaj et al. 2015 describe for one [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42) family (a CACNA1A-only deletion, without NFIX co-deletion).
+A distinct, coherent cluster of 9 records concerns [Malan-Syndrome](Malan-Syndrome), an NFIX-driven overgrowth disorder caused by deletions or point mutations at 19p13.2 — the same chromosomal region as CACNA1A. In a subset of patients the deletion spans both NFIX and CACNA1A, adding developmental delay, epilepsy, and ataxia on top of the classical NFIX overgrowth phenotype. This is mechanistically distinct from the four named CACNA1A conditions, but shares its CACNA1A-haploinsufficiency mechanism with one [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42) family — see [Malan-Syndrome](Malan-Syndrome) for the full comparison.
 
 ## Genetic testing and diagnostic-yield studies
 
@@ -46,6 +46,7 @@ Building this page surfaced a classification bug in the original four-condition 
 - [CACNA1A](CACNA1A) — parent gene/channel page
 - [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) — the other major non-condition-specific theme in the corpus
 - [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) — CACNA1A-specific case reports that don't fit one of the four named conditions
+- [Malan-Syndrome](Malan-Syndrome) — 19p13 deletion syndrome, full detail
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) — condition RFC1-related disorders and infantile paroxysmal disorders are differentiated from
 - [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1) — condition vestibular migraine and cluster headache are differentiated from
 - [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42) — shares Malan syndrome's CACNA1A-deletion/haploinsufficiency mechanism

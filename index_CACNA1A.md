@@ -22,6 +22,7 @@ Catalog of all wiki pages, organized by category.
 - [CACNA1A Channel Biophysics](CACNA1A-Channel-Biophysics) — channel regulation, presynaptic function, mouse models
 - [CACNA1A: Related Conditions and Differential Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — clinical look-alikes, Malan syndrome, and diagnostic-yield studies
 - [CACNA1A: Genotype-Phenotype Studies and Case Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) — cross-condition case reports and genotype-phenotype cohorts
+- [Malan Syndrome](Malan-Syndrome) — NFIX+CACNA1A 19p13 co-deletion syndrome
 
 ## Sources
 - [Publications Corpus — CACNA1A](Publications-Corpus-CACNA1A) — literature corpus summary (2,556 records)

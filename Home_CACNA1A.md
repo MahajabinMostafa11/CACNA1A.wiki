@@ -41,6 +41,12 @@ Literature beyond the four named conditions: channel biology and clinical differ
 - [CACNA1A: Related Conditions and Differential Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis)
 - [CACNA1A: Genotype-Phenotype Studies and Case Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports)
 
+### Sources
+- [Publications Corpus — CACNA1A](Publications-Corpus-CACNA1A) — provenance and coverage of the 2,556-record literature corpus
+
+### Reference
+- [Edge-Types](Edge-Types) — typed-edge predicate vocabulary for the KG pipeline
+
 ## Getting Started
 
 Ask your LLM to ingest key project documents:

@@ -23,7 +23,7 @@ Pepin et al. 2019 (*Epilepsia*, 90 citations) then showed the mechanism is not u
 
 Boesch & Indelicato 2021 (*Frontiers in Neurology*) note that beyond the classical paroxysmal CACNA1A presentations (FHM1, EA2), sequencing has surfaced manifold clinical features including chronic progressive ataxia, epilepsy, and psychiatric disturbance — DEE42 sits at the severe end of this expanded spectrum, combining developmental/cognitive impairment with treatment-resistant epilepsy. A related mortality-risk mechanism — *Cacna1a* S218L mice as a model for SUDEP (sudden unexpected death in epilepsy), via brainstem spreading depolarization — is covered on [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) rather than here, since the source is a commentary on a mouse study rather than DEE42 patient data directly.
 
-A related but mechanistically distinct entity, **Malan syndrome**, arises when a 19p13.2 deletion removes both NFIX and CACNA1A together, adding developmental delay and epilepsy on top of Malan syndrome's core NFIX-driven overgrowth phenotype — see [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis). This is the same CACNA1A-haploinsufficiency mechanism as the Riou/Damaj et al. 2015 deletion family above, but with NFIX co-deleted rather than CACNA1A alone.
+A related but mechanistically distinct entity, [Malan-Syndrome](Malan-Syndrome), arises when a 19p13.2 deletion removes both NFIX and CACNA1A together, adding developmental delay and epilepsy on top of Malan syndrome's core NFIX-driven overgrowth phenotype. This is the same CACNA1A-haploinsufficiency mechanism as the Riou/Damaj et al. 2015 deletion family above, but with NFIX co-deleted rather than CACNA1A alone.
 
 ## Relationship to the other CACNA1A conditions
 
@@ -36,5 +36,6 @@ DEE42 overlaps clinically with [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) 
 - [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1) — shares a gain-of-function mechanism in some DEE42 cases (Pepin et al. 2019)
 - [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6) — contrasting CAG-repeat mechanism, same gene
 - [CACNA1A-Genotype-Phenotype-and-Case-Reports](CACNA1A-Genotype-Phenotype-and-Case-Reports) — cross-condition genotype-phenotype cohorts and the SUDEP mouse-model literature
-- [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — Malan syndrome, which shares this page's haploinsufficiency mechanism
+- [Malan-Syndrome](Malan-Syndrome) — shares this page's CACNA1A-haploinsufficiency mechanism, with NFIX co-deleted
+- [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — the diagnostic-yield/NGS-panel literature DEE42 recurs in
 - [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (48 matched records — the smallest of the four, reflecting later discovery)
