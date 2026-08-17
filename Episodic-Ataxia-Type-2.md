@@ -17,7 +17,7 @@ EA2 was mapped alongside familial hemiplegic migraine to chromosome 19p13 and sh
 
 ## Clinical and physiological picture
 
-Kullmann et al. 2001 (*Lancet*) linked P/Q-type channel dysfunction to human epilepsy as well as EA2, reporting an 11-year-old with combined generalized epilepsy, episodic and progressive ataxia, and mild learning difficulties from a CACNA1A mutation — an early hint of the epilepsy overlap later formalized in [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42). At the cellular level, Walter et al. 2006 (*Nature Neuroscience*) showed that in P/Q-channel mutant mice the precision of Purkinje cell pacemaking is lost, degrading the synaptic information Purkinje cells encode — a proposed mechanistic basis for the ataxia phenotype, reversible pharmacologically by boosting calcium-activated potassium channel activity in that model.
+Kullmann et al. 2001 (*Lancet*) linked P/Q-type channel dysfunction to human epilepsy as well as EA2, reporting an 11-year-old with combined generalized epilepsy, episodic and progressive ataxia, and mild learning difficulties from a CACNA1A mutation — an early hint of the epilepsy overlap later formalized in [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42). At the cellular level, Walter et al. 2006 (*Nature Neuroscience*) showed that in P/Q-channel mutant mice the precision of Purkinje cell pacemaking is lost, degrading the synaptic information Purkinje cells encode — a proposed mechanistic basis for the ataxia phenotype, reversible pharmacologically by boosting calcium-activated potassium channel activity in that model. This sits within the broader [channel biophysics](CACNA1A-Channel-Biophysics) literature on Cav2.1 regulation and Purkinje cell physiology.
 
 ## Relationship to the other CACNA1A conditions
 
@@ -29,4 +29,6 @@ EA2 is allelic with [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Mi
 - [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1) — allelic disorder from the same founding study
 - [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6) — overlapping CAG-repeat mechanism
 - [CAG-Repeat-Expansion](CAG-Repeat-Expansion) — the repeat mechanism EA2 shares with SCA6 in some families
-- [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (648 matched records)
+- [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) — Purkinje cell physiology underlying the ataxia mechanism
+- [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — RFC1-related disorders and infantile paroxysmal disorders clinicians rule out against EA2
+- [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (652 matched records)

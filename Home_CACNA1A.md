@@ -34,6 +34,12 @@ CACNA1A causes four genetically related but clinically distinct diseases.
 
 See also [Developmental and Epileptic Encephalopathy 42](Developmental-and-Epileptic-Encephalopathy-42) and the [CACNA1A](CACNA1A) gene overview page.
 
+### Research Topics
+Literature beyond the four named conditions: channel biology and clinical differentials.
+
+- [CACNA1A Channel Biophysics](CACNA1A-Channel-Biophysics)
+- [CACNA1A: Related Conditions and Differential Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis)
+
 ## Getting Started
 
 Ask your LLM to ingest key project documents:

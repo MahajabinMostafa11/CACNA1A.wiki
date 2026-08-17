@@ -22,15 +22,21 @@ The same gene produces clinically distinct phenotypes depending on mutation type
 |---|---|---|
 | [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) | Frameshift / nonsense mutations, loss of channel function | MONDO:0007163 |
 | [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6) | Small [polyglutamine (CAG-repeat) expansion](CAG-Repeat-Expansion) | MONDO:0008457 |
-| [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42) | Biallelic / compound-heterozygous loss-of-function, or de novo dominant variants | MONDO:0014917 |
+| [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42) | Biallelic loss-of-function, **or** de novo dominant variants of either gain- or loss-of-function effect | MONDO:0014917 |
 | [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1) | Missense mutations, gain of channel function | MONDO:0020756 |
 
 Boesch & Indelicato 2021 (*Frontiers in Neurology*) frame EA2 and FHM1 together as "P/Q channelopathies" with overlapping paroxysmal presentations, and note that non-classical presentations (chronic progressive ataxia, epilepsy, psychiatric features) increasingly blur the boundaries between the four conditions as next-generation sequencing broadens the reported phenotypic spectrum. Riou/Damaj et al. 2015 (*EJHG*) explicitly describe CACNA1A patients whose phenotype spans EA2, SCA6, and epileptic-encephalopathy features in the same families, underscoring that these are four points on a shared mechanistic spectrum rather than fully separable diseases.
+
+## Beyond the four conditions
+
+Most of the corpus is not about any single named condition: [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) covers the channel-regulation and mouse-model literature the four condition pages draw their mechanisms from, and [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) covers clinical look-alikes and exploratory genetic associations that come up in the same literature without being CACNA1A disorders themselves.
 
 ## See also
 
 - [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — literature corpus this page and its children draw on
 - [CAG-Repeat-Expansion](CAG-Repeat-Expansion) — the repeat-expansion mechanism referenced above
+- [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) — channel regulation and mouse-model literature
+- [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — clinical look-alikes and exploratory associations
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2)
 - [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6)
 - [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42)

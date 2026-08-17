@@ -15,8 +15,12 @@ Catalog of all wiki pages, organized by category.
 ## Conditions
 - [Episodic Ataxia Type 2](Episodic-Ataxia-Type-2) — paroxysmal cerebellar disorder, loss-of-function CACNA1A mutations
 - [Spinocerebellar Ataxia Type 6](Spinocerebellar-Ataxia-Type-6) — progressive cerebellar ataxia, CAG-repeat expansion
-- [Developmental and Epileptic Encephalopathy 42](Developmental-and-Epileptic-Encephalopathy-42) — early-onset epilepsy/developmental disorder, biallelic or dominant loss-of-function
+- [Developmental and Epileptic Encephalopathy 42](Developmental-and-Epileptic-Encephalopathy-42) — early-onset epilepsy/developmental disorder, biallelic loss-of-function or de novo dominant gain- or loss-of-function
 - [Familial Hemiplegic Migraine Type 1](Familial-Hemiplegic-Migraine-Type-1) — migraine with motor aura, gain-of-function CACNA1A mutations
+
+## Research Topics
+- [CACNA1A Channel Biophysics](CACNA1A-Channel-Biophysics) — channel regulation, presynaptic function, mouse models
+- [CACNA1A: Related Conditions and Differential Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — clinical look-alikes and exploratory genetic associations
 
 ## Sources
 - [Publications Corpus — CACNA1A](Publications-Corpus-CACNA1A) — literature corpus summary (2,556 records)

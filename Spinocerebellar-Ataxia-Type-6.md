@@ -17,7 +17,7 @@ Zhuchenko et al. 1997 (1491 citations, the second most-cited record in the corpu
 
 ## Disease context among the polyglutamine ataxias
 
-SCA6 is one of the most-studied members of the polyglutamine spinocerebellar ataxia family (alongside SCA1, SCA2, SCA3, SCA7); Shakkottai et al. 2017 (*Nature Reviews Neuroscience*) review this group's shared and divergent molecular biology and the state of therapeutic development. Brunt et al. 2012 ("Brain pathology of spinocerebellar ataxias") situate SCA6 within the broader autosomal-dominant cerebellar ataxia (ADCA) classification, which splits progressive SCAs from the episodic ataxias (EA) as a class — the same genetic split embodied within CACNA1A itself between SCA6 and EA2. Silva et al. 2014's systematic review of hereditary ataxia epidemiology is the largest prevalence synthesis in the corpus touching this condition group.
+SCA6 is one of the most-studied members of the polyglutamine spinocerebellar ataxia family (alongside SCA1, SCA2, SCA3, SCA7); Shakkottai et al. 2017 (*Nature Reviews Neuroscience*) review this group's shared and divergent molecular biology and the state of therapeutic development. Brunt et al. 2012 ("Brain pathology of spinocerebellar ataxias") situate SCA6 within the broader autosomal-dominant cerebellar ataxia (ADCA) classification, which splits progressive SCAs from the episodic ataxias (EA) as a class — the same genetic split embodied within CACNA1A itself between SCA6 and EA2. Silva et al. 2014's systematic review of hereditary ataxia epidemiology is the largest prevalence synthesis in the corpus touching this condition group. Late-onset progressive cerebellar ataxia is also the presentation SCA6 must be distinguished from in [related conditions such as RFC1-related disorders](CACNA1A-Related-Conditions-and-Differential-Diagnosis).
 
 ## Relationship to the other CACNA1A conditions
 
@@ -28,4 +28,6 @@ SCA6 shares its causal gene and, per Jodice et al. 1997, a partially overlapping
 - [CACNA1A](CACNA1A) — parent gene/channel page
 - [CAG-Repeat-Expansion](CAG-Repeat-Expansion) — the causal mechanism for this condition
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) — overlapping CAG-repeat mechanism
-- [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (750 matched records, the largest of the four)
+- [CACNA1A-Channel-Biophysics](CACNA1A-Channel-Biophysics) — Purkinje cell channel localization underlying the cerebellar phenotype
+- [CACNA1A-Related-Conditions-and-Differential-Diagnosis](CACNA1A-Related-Conditions-and-Differential-Diagnosis) — RFC1-related disorders and other late-onset ataxia look-alikes
+- [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (764 matched records, the largest of the four)
