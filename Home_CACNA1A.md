@@ -25,7 +25,14 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
      curated human-facing nav surface, not a comprehensive catalog —
      leave that to the Index. -->
 
-*No categories yet. Add them here as the wiki grows.*
+### Conditions
+CACNA1A causes four genetically related but clinically distinct diseases.
+
+- [Episodic Ataxia Type 2](Episodic-Ataxia-Type-2)
+- [Spinocerebellar Ataxia Type 6](Spinocerebellar-Ataxia-Type-6)
+- [Familial Hemiplegic Migraine Type 1](Familial-Hemiplegic-Migraine-Type-1)
+
+See also [Developmental and Epileptic Encephalopathy 42](Developmental-and-Epileptic-Encephalopathy-42) and the [CACNA1A](CACNA1A) gene overview page.
 
 ## Getting Started
 

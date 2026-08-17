@@ -1,0 +1,36 @@
+---
+type: concept
+up: "[[Home_CACNA1A]]"
+source: "[[Publications-Corpus-CACNA1A]]"
+created: "2026-08-17"
+modified: "2026-08-17"
+---
+
+# CACNA1A
+
+CACNA1A (chromosome 19p13) encodes the pore-forming α1A subunit of the neuronal Cav2.1 (P/Q-type) voltage-gated calcium channel, and mutations in it cause four distinct, genetically related neurological diseases.
+
+## The gene and channel
+
+CACNA1A spans roughly 300 kb with 47 exons (Ophoff et al. 1996, *Cell*) and is expressed at high density in cerebellar Purkinje cells and at many central synapses, where Cav2.1 channels support neurotransmitter release (Walter et al. 2006, *Nature Neuroscience*). The gene also carries a polymorphic CAG repeat in its 3′ region that, when expanded, is itself disease-causing (see [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6)).
+
+## Four allelic diseases, one gene
+
+The same gene produces clinically distinct phenotypes depending on mutation type and mechanism — Ophoff et al. 1996 established the first two as "allelic channelopathies," and the pattern was extended twice since:
+
+| Condition | Mechanism (as characterized in the corpus) | MONDO |
+|---|---|---|
+| [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) | Frameshift / nonsense mutations, loss of channel function | MONDO:0007163 |
+| [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6) | Small polyglutamine (CAG-repeat) expansion | MONDO:0008457 |
+| [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42) | Biallelic / compound-heterozygous loss-of-function, or de novo dominant variants | MONDO:0014917 |
+| [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1) | Missense mutations, gain of channel function | MONDO:0020756 |
+
+Boesch & Indelicato 2021 (*Frontiers in Neurology*) frame EA2 and FHM1 together as "P/Q channelopathies" with overlapping paroxysmal presentations, and note that non-classical presentations (chronic progressive ataxia, epilepsy, psychiatric features) increasingly blur the boundaries between the four conditions as next-generation sequencing broadens the reported phenotypic spectrum. Riou/Damaj et al. 2015 (*EJHG*) explicitly describe CACNA1A patients whose phenotype spans EA2, SCA6, and epileptic-encephalopathy features in the same families, underscoring that these are four points on a shared mechanistic spectrum rather than fully separable diseases.
+
+## See also
+
+- [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — literature corpus this page and its children draw on
+- [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2)
+- [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6)
+- [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42)
+- [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1)
