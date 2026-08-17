@@ -32,3 +32,13 @@ Chronological record of wiki activity.
 - Promoted CAG-Repeat-Expansion to its own concept page (previously discussed inline on both Episodic-Ataxia-Type-2.md and Spinocerebellar-Ataxia-Type-6.md without a home page); cross-linked from CACNA1A.md, Episodic-Ataxia-Type-2.md, Spinocerebellar-Ataxia-Type-6.md, Publications-Corpus-CACNA1A.md, and added to index_CACNA1A.md
 - Verified via scripts/wiki-reciprocity.py: 0 violations after fixes (was 2 across 6 pages before this pass)
 - No orphans, dead links, stale claims, missing frontmatter, or untyped pages found
+
+## [2026-08-17] ingest | Thematic pages for the unmatched literature bucket
+- by: Mahajabin Mostafa via claude-code
+- Fixed a classification bug in the original condition matcher (missed plural forms — "encephalopathies", "ataxias" — and parenthesised "Ca(V)2.1" notation); recovered 19 records into the condition buckets. Updated counts: EA2 648->652, SCA6 750->764, DEE42 37->48, FHM1 unchanged at 567
+- The DEE42 fix surfaced two significant papers (Chung/Kuzniecky et al. 2016, AJHG, 261 citations; Pepin et al. 2019, Epilepsia, 90 citations) showing DEE42 can be gain-of-function as well as loss-of-function — corrected Developmental-and-Epileptic-Encephalopathy-42.md's mechanism framing and CACNA1A.md's mechanism table accordingly, since the prior text was stated too narrowly
+- Classified the remaining 830 unmatched records into channel biophysics (467), differential-diagnosis/clinical-overlap (111), exploratory genetic associations (45), and a residual 207 left unclassified
+- Created CACNA1A-Channel-Biophysics.md (concept) for the biophysics theme and CACNA1A-Related-Conditions-and-Differential-Diagnosis.md (concept) for the differential-diagnosis and exploratory-association themes; cross-linked from CACNA1A.md, Episodic-Ataxia-Type-2.md, Familial-Hemiplegic-Migraine-Type-1.md, Spinocerebellar-Ataxia-Type-6.md, and Publications-Corpus-CACNA1A.md
+- Flagged a data-quality caveat on Publications-Corpus-CACNA1A.md: manual spot-check of the residual 207 found at least two records with no plausible CACNA1A relevance (a climate-modeling paper, an organic-chemistry synthesis paper), both still tagged `diseases: CACNA1A` in the raw corpus — likely corpus-assembly false positives, not genuine CACNA1A literature
+- Added a Research Topics category to index_CACNA1A.md and Home_CACNA1A.md
+- Verified via scripts/wiki-reciprocity.py: 0 violations (9 content pages). Rebuilt the KG (scripts/kg/build-graph.sh): 15 files processed, mondo: still resolves to 5 correct MONDO IRIs
