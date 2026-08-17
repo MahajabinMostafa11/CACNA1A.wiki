@@ -1,6 +1,7 @@
 ---
 type: index
 up: "[[Home_CACNA1A]]"
+timestamp: "2026-08-17T02:04:16-04:00"
 ---
 
 # Index — CACNA1A

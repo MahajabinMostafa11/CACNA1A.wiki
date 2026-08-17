@@ -2,7 +2,7 @@
 type: source-summary
 up: "[[CACNA1A]]"
 created: "2026-08-17"
-modified: "2026-08-17"
+timestamp: "2026-08-17T02:04:16-04:00"
 ---
 
 # Publications Corpus — CACNA1A

@@ -4,7 +4,7 @@ up: "[[CACNA1A]]"
 source: "[[Publications-Corpus-CACNA1A]]"
 mondo: "MONDO:0020756"
 created: "2026-08-17"
-modified: "2026-08-17"
+timestamp: "2026-08-17T01:59:18-04:00"
 ---
 
 # Familial Hemiplegic Migraine Type 1 (FHM1)

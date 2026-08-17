@@ -3,7 +3,7 @@ type: concept
 up: "[[CACNA1A]]"
 source: "[[Publications-Corpus-CACNA1A]]"
 created: "2026-08-17"
-modified: "2026-08-17"
+timestamp: "2026-08-17T01:59:18-04:00"
 ---
 
 # CAG-Repeat Expansion (CACNA1A)

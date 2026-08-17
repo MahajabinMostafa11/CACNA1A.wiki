@@ -2,6 +2,7 @@
 type: index
 up: "[[SCHEMA_CACNA1A]]"
 tags: [conventions, vocabulary, kg]
+timestamp: "2026-08-17T01:18:36-04:00"
 ---
 
 # Edge Types

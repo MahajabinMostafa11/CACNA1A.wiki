@@ -1,6 +1,7 @@
 ---
 type: reference
 up: "[[Home_CACNA1A]]"
+timestamp: "2026-08-17T01:26:59-04:00"
 ---
 
 # Wiki Schema — CACNA1A
@@ -47,6 +48,7 @@ tags: [topic-a, topic-b]
 - `type:` — what kind of page this is (use `untyped` if unsure)
 - `up:` — parent page in the hierarchy (usually a category page or index)
 - `created:` — ISO date (`YYYY-MM-DD`) the page was first created
+- `timestamp:` — ISO 8601 UTC datetime of the last substantive edit
 
 **Optional typed edges** (add when the relationship is clear):
 - `source:` — literature or raw source this page summarizes
@@ -81,7 +83,7 @@ CACNA1A causes four genetically related but clinically distinct diseases. The wi
 
 Do not put the full disease list on a condition-specific page, and do not narrow Home's list down to a single id — each page's `mondo:` should match its own scope.
 
-**`modified:`** — ISO date (`YYYY-MM-DD`) of the page's last substantive edit. Set by hand during ingest (not auto-generated); update it whenever a page's content changes materially. See the Ingest checklist below.
+**`timestamp:`** — ISO 8601 UTC datetime of the last substantive edit. OKF-conformant field (Google Cloud Open Knowledge Format spec, June 2026). Set by hand during ingest: `date -u +%Y-%m-%dT%H:%M:%SZ`. `created:` is kept separately as the page's original creation date and is never updated after creation.
 
 ## Page types
 
@@ -229,7 +231,7 @@ When new sources, experiments, or milestones arrive:
 
 1. Read the source material
 2. Discuss key takeaways with the user
-3. Create new pages or update existing ones (with frontmatter, setting `modified:` by hand to today's ISO date on every page touched)
+3. Create new pages or update existing ones (with frontmatter). For any EXISTING page whose content changes, set `timestamp:` to the current UTC datetime (`date -u +%Y-%m-%dT%H:%M:%SZ`)
 4. Update cross-references on all affected pages
 5. Update `index_CACNA1A.md`
 6. Append to `log_CACNA1A.md`

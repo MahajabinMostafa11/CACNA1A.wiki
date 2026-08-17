@@ -4,7 +4,7 @@ up: "[[CACNA1A]]"
 source: "[[Publications-Corpus-CACNA1A]]"
 mondo: "MONDO:0014917"
 created: "2026-08-17"
-modified: "2026-08-17"
+timestamp: "2026-08-17T02:04:16-04:00"
 ---
 
 # Developmental and Epileptic Encephalopathy 42 (DEE42)
