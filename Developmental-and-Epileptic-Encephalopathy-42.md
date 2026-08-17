@@ -23,10 +23,12 @@ Boesch & Indelicato 2021 (*Frontiers in Neurology*) note that beyond the classic
 
 ## Relationship to the other CACNA1A conditions
 
-DEE42 overlaps clinically with [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) (both can involve loss-of-function CACNA1A variants and episodic/progressive ataxia features) but is distinguished by its epileptic-encephalopathy severity, developmental impairment, and — in at least one reported family (Reinson et al. 2016) — biallelic inheritance rather than the dominant pattern of the other three conditions.
+DEE42 overlaps clinically with [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) (both can involve loss-of-function CACNA1A variants and episodic/progressive ataxia features) but is distinguished by its epileptic-encephalopathy severity, developmental impairment, and — in at least one reported family (Reinson et al. 2016) — biallelic inheritance rather than the dominant pattern of the other three conditions. Its loss-of-function mechanism contrasts with the gain-of-function missense mutations of [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1) and with the CAG-repeat expansion mechanism of [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6).
 
 ## See also
 
 - [CACNA1A](CACNA1A) — parent gene/channel page
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) — overlapping loss-of-function mechanism and ataxia features
+- [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1) — contrasting gain-of-function mechanism, same gene
+- [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6) — contrasting CAG-repeat mechanism, same gene
 - [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (37 matched records — the smallest of the four, reflecting later discovery)

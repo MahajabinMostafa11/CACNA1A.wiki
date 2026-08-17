@@ -13,7 +13,7 @@ SCA6 is a slowly progressive, autosomal dominant cerebellar ataxia caused by a p
 
 ## Genetics and mechanism
 
-Zhuchenko et al. 1997 (1491 citations, the second most-cited record in the corpus) identified a polymorphic CAG repeat in the human α1A voltage-gated calcium channel subunit and showed that expanded alleles (21–27 repeats, versus 4–16 in non-ataxia controls) segregate with late-onset progressive ataxia — establishing SCA6 as a small polyglutamine-expansion disorder, mechanistically distinct from the classical large-expansion polyQ diseases. Jodice et al. 1997 (*Human Molecular Genetics*) independently reported CAG expansions in the same gene producing both an EA2-like presentation and a progressive SCA-like phenotype ("SCAG") in different families, underscoring that repeat length and family background modulate where a CACNA1A CAG expansion lands clinically between [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) and classical SCA6.
+Zhuchenko et al. 1997 (1491 citations, the second most-cited record in the corpus) identified a polymorphic [CAG repeat](CAG-Repeat-Expansion) in the human α1A voltage-gated calcium channel subunit and showed that expanded alleles (21–27 repeats, versus 4–16 in non-ataxia controls) segregate with late-onset progressive ataxia — establishing SCA6 as a small polyglutamine-expansion disorder, mechanistically distinct from the classical large-expansion polyQ diseases. Jodice et al. 1997 (*Human Molecular Genetics*) independently reported CAG expansions in the same gene producing both an EA2-like presentation and a progressive SCA-like phenotype ("SCAG") in different families, underscoring that repeat length and family background modulate where a CACNA1A CAG expansion lands clinically between [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) and classical SCA6.
 
 ## Disease context among the polyglutamine ataxias
 
@@ -26,5 +26,6 @@ SCA6 shares its causal gene and, per Jodice et al. 1997, a partially overlapping
 ## See also
 
 - [CACNA1A](CACNA1A) — parent gene/channel page
+- [CAG-Repeat-Expansion](CAG-Repeat-Expansion) — the causal mechanism for this condition
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) — overlapping CAG-repeat mechanism
 - [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (750 matched records, the largest of the four)

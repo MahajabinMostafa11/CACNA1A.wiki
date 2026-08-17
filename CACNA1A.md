@@ -12,7 +12,7 @@ CACNA1A (chromosome 19p13) encodes the pore-forming α1A subunit of the neuronal
 
 ## The gene and channel
 
-CACNA1A spans roughly 300 kb with 47 exons (Ophoff et al. 1996, *Cell*) and is expressed at high density in cerebellar Purkinje cells and at many central synapses, where Cav2.1 channels support neurotransmitter release (Walter et al. 2006, *Nature Neuroscience*). The gene also carries a polymorphic CAG repeat in its 3′ region that, when expanded, is itself disease-causing (see [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6)).
+CACNA1A spans roughly 300 kb with 47 exons (Ophoff et al. 1996, *Cell*) and is expressed at high density in cerebellar Purkinje cells and at many central synapses, where Cav2.1 channels support neurotransmitter release (Walter et al. 2006, *Nature Neuroscience*). The gene also carries a polymorphic CAG repeat in its 3′ region; expansion of this repeat is itself disease-causing (see [CAG-Repeat-Expansion](CAG-Repeat-Expansion)).
 
 ## Four allelic diseases, one gene
 
@@ -21,7 +21,7 @@ The same gene produces clinically distinct phenotypes depending on mutation type
 | Condition | Mechanism (as characterized in the corpus) | MONDO |
 |---|---|---|
 | [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2) | Frameshift / nonsense mutations, loss of channel function | MONDO:0007163 |
-| [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6) | Small polyglutamine (CAG-repeat) expansion | MONDO:0008457 |
+| [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6) | Small [polyglutamine (CAG-repeat) expansion](CAG-Repeat-Expansion) | MONDO:0008457 |
 | [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42) | Biallelic / compound-heterozygous loss-of-function, or de novo dominant variants | MONDO:0014917 |
 | [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1) | Missense mutations, gain of channel function | MONDO:0020756 |
 
@@ -30,6 +30,7 @@ Boesch & Indelicato 2021 (*Frontiers in Neurology*) frame EA2 and FHM1 together 
 ## See also
 
 - [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — literature corpus this page and its children draw on
+- [CAG-Repeat-Expansion](CAG-Repeat-Expansion) — the repeat-expansion mechanism referenced above
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2)
 - [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6)
 - [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42)

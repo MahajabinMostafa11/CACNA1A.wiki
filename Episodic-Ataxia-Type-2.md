@@ -13,7 +13,7 @@ EA2 is a paroxysmal cerebellar disorder caused by loss-of-function mutations in 
 
 ## Genetics and mechanism
 
-EA2 was mapped alongside familial hemiplegic migraine to chromosome 19p13 and shown to result from mutations in CACNA1A (then called CACNL1A4) by Ophoff et al. 1996 (*Cell*, 2054 citations) — the founding paper for this whole allelic-channelopathy family. Where FHM1 mutations were missense, the EA2 mutations in that same study disrupted the reading frame (frameshift/nonsense), consistent with the loss-of-channel-function mechanism that subsequent work confirmed for EA2 generally. Jodice et al. 1997 (*Human Molecular Genetics*) further showed that small CAG-repeat expansions in the same gene — smaller than the pathogenic SCA6 range — can also produce an EA2-like phenotype in some families, with interictal symptoms ranging from isolated nystagmus to progressive cerebellar ataxia, blurring the line with [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6).
+EA2 was mapped alongside familial hemiplegic migraine to chromosome 19p13 and shown to result from mutations in CACNA1A (then called CACNL1A4) by Ophoff et al. 1996 (*Cell*, 2054 citations) — the founding paper for this whole allelic-channelopathy family. Where FHM1 mutations were missense, the EA2 mutations in that same study disrupted the reading frame (frameshift/nonsense), consistent with the loss-of-channel-function mechanism that subsequent work confirmed for EA2 generally. Jodice et al. 1997 (*Human Molecular Genetics*) further showed that small [CAG-repeat expansions](CAG-Repeat-Expansion) in the same gene — smaller than the pathogenic SCA6 range — can also produce an EA2-like phenotype in some families, with interictal symptoms ranging from isolated nystagmus to progressive cerebellar ataxia, blurring the line with [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6).
 
 ## Clinical and physiological picture
 
@@ -28,4 +28,5 @@ EA2 is allelic with [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Mi
 - [CACNA1A](CACNA1A) — parent gene/channel page
 - [Familial-Hemiplegic-Migraine-Type-1](Familial-Hemiplegic-Migraine-Type-1) — allelic disorder from the same founding study
 - [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6) — overlapping CAG-repeat mechanism
+- [CAG-Repeat-Expansion](CAG-Repeat-Expansion) — the repeat mechanism EA2 shares with SCA6 in some families
 - [Publications-Corpus-CACNA1A](Publications-Corpus-CACNA1A) — source corpus (648 matched records)

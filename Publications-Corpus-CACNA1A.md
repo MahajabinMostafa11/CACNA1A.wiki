@@ -36,6 +36,7 @@ The single most-cited record in the corpus is Ophoff et al. 1996 (*Cell*, 2054 c
 ## See also
 
 - [CACNA1A](CACNA1A) — the gene/channel this corpus is about
+- [CAG-Repeat-Expansion](CAG-Repeat-Expansion) — mechanism distinguishing SCA6 (and some EA2 cases) from the rest
 - [Episodic-Ataxia-Type-2](Episodic-Ataxia-Type-2)
 - [Spinocerebellar-Ataxia-Type-6](Spinocerebellar-Ataxia-Type-6)
 - [Developmental-and-Epileptic-Encephalopathy-42](Developmental-and-Epileptic-Encephalopathy-42)
