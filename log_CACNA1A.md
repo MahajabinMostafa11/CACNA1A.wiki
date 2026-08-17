@@ -24,3 +24,11 @@ Chronological record of wiki activity.
 - Created Publications-Corpus-CACNA1A.md (source-summary) documenting corpus provenance and per-condition record counts
 - Created CACNA1A.md (concept) as the gene/channel parent page, plus four condition entity pages each with a single mondo: id: Episodic-Ataxia-Type-2.md (MONDO:0007163, 648 records), Spinocerebellar-Ataxia-Type-6.md (MONDO:0008457, 750 records), Developmental-and-Epileptic-Encephalopathy-42.md (MONDO:0014917, 37 records), Familial-Hemiplegic-Migraine-Type-1.md (MONDO:0020756, 567 records)
 - Updated index_CACNA1A.md with Overview/Conditions/Sources sections and Home_CACNA1A.md's Categories section with the new Conditions category
+
+## [2026-08-17] lint | First lint pass
+- by: Mahajabin Mostafa via claude-code
+- Fixed 2 reciprocity violations: Developmental-and-Epileptic-Encephalopathy-42.md now links back to Familial-Hemiplegic-Migraine-Type-1 and Spinocerebellar-Ataxia-Type-6, which had one-way links into it
+- Added Edge-Types.md to index_CACNA1A.md's Reference section (existed but wasn't catalogued)
+- Promoted CAG-Repeat-Expansion to its own concept page (previously discussed inline on both Episodic-Ataxia-Type-2.md and Spinocerebellar-Ataxia-Type-6.md without a home page); cross-linked from CACNA1A.md, Episodic-Ataxia-Type-2.md, Spinocerebellar-Ataxia-Type-6.md, Publications-Corpus-CACNA1A.md, and added to index_CACNA1A.md
+- Verified via scripts/wiki-reciprocity.py: 0 violations after fixes (was 2 across 6 pages before this pass)
+- No orphans, dead links, stale claims, missing frontmatter, or untyped pages found
